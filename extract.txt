@@ -1,0 +1,5 @@
+const data = window.chartData || {};
+const assignmentId = data.assignment || "GA6-Q2";
+const values = data.values || {};
+const report = { assignment: assignmentId, values: values };
+console.log(JSON.stringify(report, null, 2));
